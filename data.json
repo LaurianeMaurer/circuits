@@ -64,7 +64,7 @@
 
     "steps": [
       {
-        "type": "camping",
+        "type": "campingcar",
         "name": "Aire camping",
         "lat": 43.6045,
         "lng": 1.444
@@ -80,7 +80,7 @@
   {
     "id": "circuit-3",
     "name": "Circuit en Allemagne",
-    "type": "ville",
+    "type": "nature",
     "days": 3,
     "description": "Découverte du nord de l'Allemagne",
     "image": "https://via.placeholder.com/400x200",
@@ -88,7 +88,7 @@
 
     "steps": [
       {
-        "type": "restaurant",
+        "type": "rando",
         "name": "Restaurant centre",
         "lat": 53.608,
         "lng": 8.448
