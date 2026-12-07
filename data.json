@@ -55,7 +55,7 @@
  {
     "id": "circuit-2",
     "name": "Les merveilles des Vermeilles : Anse de Paulilles",
-    "type": "Nature",
+    "type": "nature",
     "mode": "Camping-car",
     "days": 2,
     "description": "Randonnée et nature autour de Toulouse",
