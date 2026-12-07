@@ -2,7 +2,7 @@
   {
     "id": "circuit-1",
     "name": "Découverte du parc naturel régional du Haut-Languedoc",
-    "type": "nature",
+    "category": "nature",
     "mode" : "camping-car",
     "days": 4,
     "description": "Circuit vélo & rando dans le parc naturel régional du Haut-Languedoc",
@@ -55,7 +55,7 @@
  {
     "id": "circuit-2",
     "name": "Les merveilles des Vermeilles : Anse de Paulilles",
-    "type": "nature",
+    "category": "nature",
     "mode": "camping-car",
     "days": 2,
     "description": "Randonnée et nature autour de Toulouse",
@@ -80,7 +80,7 @@
   {
     "id": "circuit-3",
     "name": "Circuit en Allemagne",
-    "type": "nature",
+    "category": "ville",
     "days": 3,
     "description": "Découverte du nord de l'Allemagne",
     "image": "https://via.placeholder.com/400x200",
