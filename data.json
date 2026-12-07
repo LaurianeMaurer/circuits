@@ -81,6 +81,7 @@
     "id": "circuit-3",
     "name": "Circuit en Allemagne",
     "category": "ville",
+    "mode": "marche",
     "days": 3,
     "description": "Découverte du nord de l'Allemagne",
     "image": "https://via.placeholder.com/400x200",
