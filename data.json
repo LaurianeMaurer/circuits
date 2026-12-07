@@ -11,7 +11,7 @@
 
     "steps": [
       {
-        "type": "campingcar",
+        "type": "aire",
         "name": "Aire de camping-car de Labastide-Rouairoux",
         "description": "Aire de camping-car gratuite, très calme, 6 places, avec tous les services, proche des commerces, et devant la voie verte pour les amateurs de cyclisme!",
         "url": "https://park4night.com/fr/place/35576",
@@ -64,7 +64,7 @@
 
     "steps": [
       {
-        "type": "campingcar",
+        "type": "aire",
         "name": "Aire camping",
         "lat": 43.6045,
         "lng": 1.444
@@ -88,7 +88,7 @@
 
     "steps": [
       {
-        "type": "rando",
+        "type": "restaurant",
         "name": "Restaurant centre",
         "lat": 53.608,
         "lng": 8.448
